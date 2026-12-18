@@ -1,116 +1,105 @@
 <!DOCTYPE html>
-<html lang="tr" data-lang="tr" data-title-tr="Boom Boom Block · Blok Bulmaca Oyunu" data-title-en="Boom Boom Block · Block Puzzle Game">
+<html lang="tr" data-lang="tr" data-title-tr="Boom Boom Block · Android blok bulmaca oyunu" data-title-en="Boom Boom Block · Block puzzle game for Android">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boom Boom Block · Blok Bulmaca Oyunu</title>
-<meta name="description" content="Boom Boom Block: blokları yerleştir, satırları patlat. Meyve, hayvan, uzay ve kahraman temalarıyla rahatlatıcı bir blok bulmaca oyunu.">
+<title>Boom Boom Block · Android blok bulmaca oyunu</title>
+<meta name="description" content="Boom Boom Block, 8x8 tahtada oynanan bir blok bulmaca oyunu. Meyve, hayvan, uzay ve kahraman temaları, 100 seviyelik macera modu.">
 <meta property="og:title" content="Boom Boom Block">
-<meta property="og:description" content="Blokları yerleştir, satırları patlat, rekorunu kır. / Place blocks, blast lines, beat your best score.">
+<meta property="og:description" content="8x8 tahtada blok bulmaca. Satırları doldur, patlat, rekorunu geç.">
 <meta property="og:image" content="https://alibastas.github.io/boom-boom-block/img/icon.png">
 <link rel="icon" href="../favicon.png">
 <link rel="stylesheet" href="../site.css">
 <script src="../lang.js"></script>
 </head>
 <body>
-<header class="topbar">
+<header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../">
-      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-      Ali Bastas
-    </a>
-    <nav class="nav">
-      <a class="hide-sm" href="#features"><span lang="tr">Özellikler</span><span lang="en">Features</span></a>
-      <a class="hide-sm" href="#themes"><span lang="tr">Temalar</span><span lang="en">Themes</span></a>
-      <a class="hide-sm" href="privacy/"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a>
-      <div class="lang-switch" role="group" aria-label="Dil / Language">
+    <a class="wordmark" href="../">Ali Bastas</a>
+    <nav class="site-nav">
+      <a class="opt" href="#ekran"><span lang="tr">Ekran görüntüleri</span><span lang="en">Screenshots</span></a>
+      <a class="opt" href="privacy/"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a>
+      <span class="lang" role="group" aria-label="Dil / Language">
         <button type="button" data-set-lang="tr" aria-pressed="true">TR</button>
         <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      </div>
+      </span>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="wrap game-hero">
-    <div>
-      <div class="app-id">
-        <img src="img/icon.png" width="84" height="84" alt="Boom Boom Block">
-        <div>
-          <strong>Boom Boom Block</strong>
-          <small><span lang="tr">Bulmaca · Ücretsiz</span><span lang="en">Puzzle · Free</span></small>
-        </div>
-      </div>
-      <h1 style="font-size:clamp(32px,5vw,50px);line-height:1.08;letter-spacing:-0.03em;margin:0 0 16px">
-        <span lang="tr">Yerleştir. Patlat.<br>Rahatla.</span>
-        <span lang="en">Place. Blast.<br>Unwind.</span>
-      </h1>
-      <p class="lead" style="color:var(--muted);font-size:clamp(17px,2vw,19px);margin:0">
-        <span lang="tr">8x8 tahtaya blokları yerleştir, satır ve sütunları doldurup patlat. Aynı anda birden fazla satır patlattıkça puanın katlanarak büyür.</span>
-        <span lang="en">Drop blocks on the 8x8 board and fill rows and columns to blast them. Clear several lines at once and your score multiplies.</span>
-      </p>
-      <div class="cta-row">
-        <span class="btn btn-primary" aria-disabled="true">
+  <section class="game-hero">
+    <div class="scatter" aria-hidden="true">
+      <img src="img/blocks/fruit_1.webp" alt="" style="left:4%;top:12%;transform:rotate(-12deg)">
+      <img src="img/blocks/animal_4.webp" alt="" style="left:38%;top:6%;transform:rotate(9deg)">
+      <img src="img/blocks/space_4.webp" alt="" style="left:52%;top:72%;transform:rotate(-8deg)">
+      <img src="img/blocks/human_3.webp" alt="" style="left:2%;top:80%;transform:rotate(14deg)">
+      <img src="img/blocks/fruit_5.webp" alt="" style="right:3%;top:8%;transform:rotate(11deg)">
+      <img src="img/blocks/animal_3.webp" alt="" style="right:6%;top:84%;transform:rotate(-10deg)">
+    </div>
+    <div class="wrap">
+      <div>
+        <img class="app-icon" src="img/icon.png" width="96" height="96" alt="Boom Boom Block">
+        <h1 class="logo"><span>Boom Boom</span><span class="accent">Block</span></h1>
+        <p class="tagline">
+          <span lang="tr">8x8 tahtaya blokları yerleştir, dolan satır ve sütunlar patlasın. Aynı anda ne kadar çok satır patlatırsan puanın o kadar hızlı büyür.</span>
+          <span lang="en">Drop blocks on an 8x8 board and watch full rows and columns burst. The more lines you clear at once, the faster your score climbs.</span>
+        </p>
+        <span class="store-btn" aria-disabled="true">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M4 3.5v17l9-8.5z"/><path fill="#60a5fa" d="M4 3.5l9 8.5 3-2.8L5.6 2.9C5 2.6 4.4 2.9 4 3.5z"/><path fill="#fbbf24" d="M16 9.2L13 12l3 2.8 3.4-1.9c.9-.5.9-1.4 0-1.9z"/><path fill="#f87171" d="M4 20.5c.4.6 1 .9 1.6.6L16 14.8 13 12z"/></svg>
-          <span lang="tr">Yakında Google Play'de</span><span lang="en">Coming soon to Google Play</span>
+          <span><small lang="tr">Çok yakında</small><small lang="en">Coming soon on</small><strong>Google Play</strong></span>
         </span>
-        <a class="btn btn-ghost" href="#screens"><span lang="tr">Ekran görüntüleri</span><span lang="en">Screenshots</span></a>
+        <p class="hero-meta"><span lang="tr">Android · Ücretsiz · 13+</span><span lang="en">Android · Free · 13+</span></p>
       </div>
+      <div class="device"><img src="img/fruit.webp" width="540" height="960" alt="Meyve Şöleni temasında oyun ekranı"></div>
     </div>
-    <div class="phone-stack" aria-hidden="true">
-      <div class="phone back"><img src="img/space-home.webp" width="400" height="800" alt=""></div>
-      <div class="phone front"><img src="img/fruit-game.webp" width="400" height="800" alt=""></div>
-    </div>
-  </div>
+  </section>
 
-  <section id="screens">
+  <section class="section" id="ekran">
     <div class="wrap">
       <h2><span lang="tr">Ekran görüntüleri</span><span lang="en">Screenshots</span></h2>
-      <p class="sub"><span lang="tr">Her tema kendi blokları, duvar kâğıdı ve renkleriyle gelir.</span><span lang="en">Every theme brings its own blocks, wallpaper and colors.</span></p>
-      <div class="shots">
-        <figure class="shot" style="margin:0"><img src="img/fruit-game.webp" width="400" height="800" loading="lazy" alt="Meyve Şöleni teması / Fruit Punch theme"><figcaption><span lang="tr">Meyve Şöleni</span><span lang="en">Fruit Punch</span></figcaption></figure>
-        <figure class="shot" style="margin:0"><img src="img/animal-game.webp" width="400" height="800" loading="lazy" alt="Hayvan Dostlar teması / Animal Pals theme"><figcaption><span lang="tr">Hayvan Dostlar</span><span lang="en">Animal Pals</span></figcaption></figure>
-        <figure class="shot" style="margin:0"><img src="img/space-game.webp" width="400" height="800" loading="lazy" alt="Derin Uzay teması / Deep Space theme"><figcaption><span lang="tr">Derin Uzay</span><span lang="en">Deep Space</span></figcaption></figure>
-        <figure class="shot" style="margin:0"><img src="img/hero-game.webp" width="400" height="800" loading="lazy" alt="Kahraman Takımı teması / Hero Squad theme"><figcaption><span lang="tr">Kahraman Takımı</span><span lang="en">Hero Squad</span></figcaption></figure>
+      <p class="intro"><span lang="tr">Dört tema var. Her biri blokları, arka planı ve menüleri birlikte değiştirir.</span><span lang="en">There are four themes. Each one changes the blocks, the background and the menus together.</span></p>
+      <div class="strip">
+        <figure><img src="img/fruit.webp" width="540" height="960" loading="lazy" alt="Meyve Şöleni teması"><figcaption><span lang="tr">Meyve Şöleni</span><span lang="en">Fruit Punch</span></figcaption></figure>
+        <figure><img src="img/animal.webp" width="540" height="960" loading="lazy" alt="Hayvan Dostlar teması"><figcaption><span lang="tr">Hayvan Dostlar</span><span lang="en">Animal Pals</span></figcaption></figure>
+        <figure><img src="img/space.webp" width="540" height="960" loading="lazy" alt="Derin Uzay teması"><figcaption><span lang="tr">Derin Uzay</span><span lang="en">Deep Space</span></figcaption></figure>
+        <figure><img src="img/hero.webp" width="540" height="960" loading="lazy" alt="Kahraman Takımı teması"><figcaption><span lang="tr">Kahraman Takımı</span><span lang="en">Hero Squad</span></figcaption></figure>
+        <figure><img src="img/home.webp" width="540" height="960" loading="lazy" alt="Ana menü"><figcaption><span lang="tr">Ana menü</span><span lang="en">Main menu</span></figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section id="features">
+  <section class="section">
     <div class="wrap">
-      <h2><span lang="tr">Neden seveceksin</span><span lang="en">Why you'll love it</span></h2>
-      <p class="sub"><span lang="tr">Kolay başla, bırakması zor olsun.</span><span lang="en">Easy to start, hard to put down.</span></p>
-      <div class="features">
-        <div class="feature"><div class="ico">💥</div><h3><span lang="tr">Zincirleme patlamalar</span><span lang="en">Chain blasts</span></h3><p><span lang="tr">Birden fazla satırı aynı anda patlat, seri yap, puanını katla.</span><span lang="en">Clear several lines at once, keep the streak going and multiply your score.</span></p></div>
-        <div class="feature"><div class="ico">🎨</div><h3><span lang="tr">Karakterli temalar</span><span lang="en">Character themes</span></h3><p><span lang="tr">Meyveler, hayvanlar, uzay ve kahramanlar. Her temanın kendi duvar kâğıdı var.</span><span lang="en">Fruits, animals, space and heroes, each with its own wallpaper.</span></p></div>
-        <div class="feature"><div class="ico">🗺️</div><h3><span lang="tr">100 seviyelik Macera</span><span lang="en">100-level Adventure</span></h3><p><span lang="tr">Hedefleri tamamla, yıldız topla, yeni seviyelerin kilidini aç.</span><span lang="en">Complete goals, collect stars and unlock new levels.</span></p></div>
-        <div class="feature"><div class="ico">💣</div><h3><span lang="tr">Özel bloklar</span><span lang="en">Special blocks</span></h3><p><span lang="tr">Bombalar, çarpanlar ve şimşekler büyük anlar yaratır.</span><span lang="en">Bombs, multipliers and lightning create big moments.</span></p></div>
-        <div class="feature"><div class="ico">📴</div><h3><span lang="tr">İnternetsiz oyna</span><span lang="en">Play offline</span></h3><p><span lang="tr">Hesap gerekmez, ilerlemen cihazında kalır.</span><span lang="en">No account needed; your progress stays on your device.</span></p></div>
-        <div class="feature"><div class="ico">🌍</div><h3><span lang="tr">Türkçe ve İngilizce</span><span lang="en">Turkish & English</span></h3><p><span lang="tr">Oyunun tamamı iki dilde, ayarlardan tek dokunuşla değişir.</span><span lang="en">The whole game in two languages, switch with one tap in settings.</span></p></div>
+      <h2><span lang="tr">Oyun hakkında</span><span lang="en">About the game</span></h2>
+      <p class="intro"><span lang="tr">Kuralları bir dakikada öğrenilir; iyi bir skor için plan yapmak gerekir.</span><span lang="en">You learn the rules in a minute; a good score takes planning.</span></p>
+      <div class="facts">
+        <div><h3><span lang="tr">Klasik mod</span><span lang="en">Classic mode</span></h3><p><span lang="tr">Yer kalmayana kadar oyna. Üst üste patlatmalar seri oluşturur, seri sürdükçe puan katlanır.</span><span lang="en">Play until the board fills up. Back-to-back clears build a streak, and the streak multiplies your points.</span></p></div>
+        <div><h3><span lang="tr">100 seviyelik macera</span><span lang="en">100-level adventure</span></h3><p><span lang="tr">Her seviyenin kendi hedefi var. Seviyeleri bitirdikçe yıldız toplarsın.</span><span lang="en">Each level has its own goal. Finish levels to collect stars.</span></p></div>
+        <div><h3><span lang="tr">Özel bloklar</span><span lang="en">Special blocks</span></h3><p><span lang="tr">Bomba çevresini temizler, şimşek bloğu bütün satırını ve sütununu patlatır, 2x ve 3x blokları o satırın puanını katlar.</span><span lang="en">Bombs clear their surroundings, lightning blocks blast their whole row and column, and 2x and 3x blocks multiply that line's points.</span></p></div>
+        <div><h3><span lang="tr">İnternet gerekmez</span><span lang="en">Works offline</span></h3><p><span lang="tr">Hesap açmadan oynarsın. Skorların ve ilerlemen yalnızca telefonunda saklanır.</span><span lang="en">No account needed. Your scores and progress are stored only on your phone.</span></p></div>
       </div>
     </div>
   </section>
 
-  <section id="themes">
+  <section class="section">
     <div class="wrap">
-      <h2><span lang="tr">Temalar</span><span lang="en">Themes</span></h2>
-      <p class="sub"><span lang="tr">Bloklar, duvar kâğıdı ve menüler birlikte değişir.</span><span lang="en">Blocks, wallpaper and menus change together.</span></p>
-      <div class="themes">
-        <div class="theme fruit"><h3><span lang="tr">Meyve Şöleni</span><span lang="en">Fruit Punch</span></h3><div class="tiles"><img src="img/blocks/fruit_1.webp" alt="" width="56" height="56"><img src="img/blocks/fruit_2.webp" alt="" width="56" height="56"><img src="img/blocks/fruit_3.webp" alt="" width="56" height="56"><img src="img/blocks/fruit_4.webp" alt="" width="56" height="56"><img src="img/blocks/fruit_5.webp" alt="" width="56" height="56"></div></div>
-        <div class="theme animal"><h3><span lang="tr">Hayvan Dostlar</span><span lang="en">Animal Pals</span></h3><div class="tiles"><img src="img/blocks/animal_1.webp" alt="" width="56" height="56"><img src="img/blocks/animal_2.webp" alt="" width="56" height="56"><img src="img/blocks/animal_3.webp" alt="" width="56" height="56"><img src="img/blocks/animal_4.webp" alt="" width="56" height="56"><img src="img/blocks/animal_5.webp" alt="" width="56" height="56"></div></div>
-        <div class="theme space"><h3><span lang="tr">Derin Uzay</span><span lang="en">Deep Space</span></h3><div class="tiles"><img src="img/blocks/space_1.webp" alt="" width="56" height="56"><img src="img/blocks/space_2.webp" alt="" width="56" height="56"><img src="img/blocks/space_3.webp" alt="" width="56" height="56"><img src="img/blocks/space_4.webp" alt="" width="56" height="56"><img src="img/blocks/space_5.webp" alt="" width="56" height="56"></div></div>
-        <div class="theme hero"><h3><span lang="tr">Kahraman Takımı</span><span lang="en">Hero Squad</span></h3><div class="tiles"><img src="img/blocks/human_1.webp" alt="" width="56" height="56"><img src="img/blocks/human_2.webp" alt="" width="56" height="56"><img src="img/blocks/human_3.webp" alt="" width="56" height="56"><img src="img/blocks/human_4.webp" alt="" width="56" height="56"><img src="img/blocks/human_5.webp" alt="" width="56" height="56"></div></div>
-      </div>
+      <dl class="info">
+        <div><dt><span lang="tr">Platform</span><span lang="en">Platform</span></dt><dd>Android</dd></div>
+        <div><dt><span lang="tr">Fiyat</span><span lang="en">Price</span></dt><dd><span lang="tr">Ücretsiz, reklamlı</span><span lang="en">Free, with ads</span></dd></div>
+        <div><dt><span lang="tr">Dil</span><span lang="en">Languages</span></dt><dd><span lang="tr">Türkçe, İngilizce</span><span lang="en">Turkish, English</span></dd></div>
+        <div><dt><span lang="tr">Yaş</span><span lang="en">Age</span></dt><dd>13+</dd></div>
+      </dl>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
     <span>© 2026 Ali Bastas · <a href="mailto:alibastas006@gmail.com">alibastas006@gmail.com</a></span>
     <nav>
+      <a href="privacy/"><span lang="tr">Gizlilik politikası</span><span lang="en">Privacy policy</span></a>
       <a href="../"><span lang="tr">Tüm oyunlar</span><span lang="en">All games</span></a>
-      <a href="privacy/"><span lang="tr">Gizlilik Politikası</span><span lang="en">Privacy Policy</span></a>
     </nav>
   </div>
 </footer>
